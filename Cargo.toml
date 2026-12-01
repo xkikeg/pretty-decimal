@@ -1,10 +1,15 @@
 [package]
 name = "pretty_decimal"
-version = "0.3.0"
+authors = ["kikeg"]
+version = "0.3.1"
 edition = "2024"
 rust-version = "1.85.0"
 license = "Apache-2.0"
 description = "library for Decimal type with pretty printing."
+repository = "https://github.com/xkikeg/pretty-decimal"
+readme = "README.md"
+keywords = ["decimal", "number", "format", "comma", "pretty-print"]
+categories = ["value-formatting", "mathematics"]
 
 [dependencies]
 arrayvec = "0.7.6"
