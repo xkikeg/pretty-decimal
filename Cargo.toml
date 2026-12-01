@@ -7,7 +7,6 @@ rust-version = "1.79.0"
 license = "Apache-2.0"
 description = "library for Decimal type with pretty printing."
 repository = "https://github.com/xkikeg/pretty-decimal"
-documentation = "https://docs.rs/pretty_decimal"
 readme = "README.md"
 keywords = ["decimal", "number", "format", "comma", "pretty-print"]
 categories = ["value-formatting", "mathematics"]
