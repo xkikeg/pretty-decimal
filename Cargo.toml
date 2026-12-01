@@ -2,7 +2,7 @@
 name = "pretty_decimal"
 version = "0.3.0"
 edition = "2018"
-rust-version = "1.79.0"
+rust-version = "1.85.0"
 license = "Apache-2.0"
 description = "library for Decimal type with pretty printing."
 
