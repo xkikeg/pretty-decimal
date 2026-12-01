@@ -3,7 +3,7 @@ use std::str::FromStr;
 
 use pretty_decimal::PrettyDecimal;
 
-use criterion::{criterion_group, criterion_main, BenchmarkId, Criterion};
+use criterion::{BenchmarkId, Criterion, criterion_group, criterion_main};
 use rust_decimal::Decimal;
 use rust_decimal_macros::dec;
 

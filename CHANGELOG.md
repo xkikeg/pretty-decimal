@@ -8,6 +8,7 @@
 
 * Minimum supported Rust version is now 1.85.0 (was 1.79.0), so the development dependencies
   can be kept up to date. The library's own dependencies are unchanged.
+* Edition is now 2024 (was 2018).
 
 ### Fixed
 
