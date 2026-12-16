@@ -15,7 +15,7 @@ categories = ["value-formatting", "mathematics"]
 arrayvec = "0.7.6"
 bounded-static = { version = "0.8", default-features = false, features = ["derive"], optional = true}
 itoa = "1.0.17"
-rust_decimal = "1.40.0"
+rust_decimal = "1.43.0"
 thiserror = "2.0.17"
 
 [features]
