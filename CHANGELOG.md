@@ -6,10 +6,14 @@
 
 ### Changed
 
+### Fixed
+
+## [0.4.0] - 2026-12-16
+
+### Changed
+
 * The `bounded-static` feature now uses bounded-static 0.9 (was 0.8). The trait impls belong to
   that version, so this is a breaking change for code using bounded-static 0.8 with this feature.
-
-### Fixed
 
 ## [0.3.1] - 2026-12-01
 
